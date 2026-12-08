@@ -1,0 +1,181 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  min-height: 100vh;
+}
+
+.app-header {
+  background-color: #2563eb;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.app-header h1 {
+  margin-bottom: 8px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 30px;
+}
+
+.note-form-section,
+.notes-section {
+  background: white;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+label {
+  display: block;
+  margin: 15px 0 6px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 11px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+.cancel-button {
+  display: none;
+  background-color: #64748b;
+}
+
+.cancel-button:hover {
+  background-color: #475569;
+}
+
+.notes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.notes-container {
+  display: grid;
+  gap: 16px;
+}
+
+.note-card {
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #2563eb;
+  border-radius: 6px;
+  padding: 18px;
+  background-color: #f8fafc;
+}
+
+.note-card h3 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.note-card p {
+  white-space: pre-wrap;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.note-date {
+  color: #64748b;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.note-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-button {
+  background-color: #16a34a;
+}
+
+.edit-button:hover {
+  background-color: #15803d;
+}
+
+.delete-button {
+  background-color: #dc2626;
+}
+
+.delete-button:hover {
+  background-color: #b91c1c;
+}
+
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.success {
+  color: #15803d;
+}
+
+.error {
+  color: #dc2626;
+}
+
+.empty-message {
+  color: #64748b;
+  text-align: center;
+  padding: 30px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
